@@ -140,6 +140,8 @@
     <ClCompile Include="..\..\sourse\finance.c" />
     <ClCompile Include="..\..\sourse\main.c" />
     <ClCompile Include="..\..\sourse\database.c" />
+    <ClCompile Include="..\..\sourse\app.c" />
+    <ClCompile Include="..\..\sourse\gui.c" />
     <ClCompile Include="..\..\tests\test_database.c" />
     <ClCompile Include="..\..\tests\test_expense.c" />
     <ClCompile Include="..\..\tests\test_finance.c" />
@@ -150,6 +152,8 @@
     <ClInclude Include="..\..\include\expense.h" />
     <ClInclude Include="..\..\include\finance.h" />
     <ClInclude Include="..\..\include\database.h" />
+    <ClInclude Include="..\..\include\app.h" />
+    <ClInclude Include="..\..\include\gui.h" />
     <ClInclude Include="..\..\tests\tests.h" />
     <ClInclude Include="..\..\libraries\sqlite\sqlite3.h" />
   </ItemGroup>

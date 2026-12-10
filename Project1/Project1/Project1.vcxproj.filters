@@ -29,6 +29,12 @@
     <ClCompile Include="..\..\sourse\database.c">
       <Filter>sourse</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\sourse\app.c">
+      <Filter>sourse</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\sourse\gui.c">
+      <Filter>sourse</Filter>
+    </ClCompile>
     <ClCompile Include="..\..\tests\test_database.c">
       <Filter>tests</Filter>
     </ClCompile>
@@ -53,6 +59,12 @@
       <Filter>include</Filter>
     </ClInclude>
     <ClInclude Include="..\..\include\database.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\app.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\gui.h">
       <Filter>include</Filter>
     </ClInclude>
     <ClInclude Include="..\..\tests\tests.h">
