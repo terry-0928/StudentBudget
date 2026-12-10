@@ -1,0 +1,8 @@
+# Windows 檔案固定用 CRLF
+*.bat text eol=crlf
+*.sln text eol=crlf
+*.vcxproj text eol=crlf
+*.filters text eol=crlf
+
+# 二進位檔
+*.lib binary

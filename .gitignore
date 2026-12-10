@@ -53,3 +53,39 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# ===== Visual Studio 快取與編譯產物 =====
+.vs/
+x64/
+x86/
+[Ww]in32/
+[Dd]ebug/
+[Rr]elease/
+ipch/
+*.vcxproj.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.ipch
+*.aps
+*.tlog
+*.iobj
+*.ipdb
+*.obj
+*.pdb
+*.ilk
+*.exe
+temp/
+
+# ===== 程式執行或測試產生的資料（可能含私人消費紀錄，不上傳） =====
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.csv
+
+# ===== 必須上傳的第三方函式庫 =====
+# 上面的 *.lib 規則會擋掉 raylib 靜態函式庫，這裡設例外
+!libraries/raylib/lib/raylib.lib

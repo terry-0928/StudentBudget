@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="include">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="sourse">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="sqlite">
+      <UniqueIdentifier>{6B2E4C1A-3F7D-4E8B-9A15-2C8D0F4B7E61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="tests">
+      <UniqueIdentifier>{A41D7C3E-5B92-4F06-8E2A-7D1C9B3F5A20}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\sourse\main.c">
+      <Filter>sourse</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\sourse\expense.c">
+      <Filter>sourse</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\sourse\finance.c">
+      <Filter>sourse</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\sourse\database.c">
+      <Filter>sourse</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\tests\test_database.c">
+      <Filter>tests</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\tests\test_expense.c">
+      <Filter>tests</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\tests\test_finance.c">
+      <Filter>tests</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\libraries\sqlite\sqlite3.c">
+      <Filter>sqlite</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\include\common.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\expense.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\finance.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\database.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\tests\tests.h">
+      <Filter>tests</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\libraries\sqlite\sqlite3.h">
+      <Filter>sqlite</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

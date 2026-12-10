@@ -1,0 +1,9 @@
+root = true
+
+# C 原始碼用 UTF-8 (BOM) 存檔
+[*.{c,h}]
+charset = utf-8-bom
+
+# 第三方函式庫不套用
+[libraries/**]
+charset = unset
