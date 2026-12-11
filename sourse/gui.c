@@ -927,14 +927,22 @@ int runGui(void)
         {
             g_blockInput = g_confirmOpen;
             drawTopBar();
-            if (g_page == PAGE_HOME)
+            switch (g_page)
+            {
+            case PAGE_HOME:
                 drawHomePage();
-            else if (g_page == PAGE_RECORDS)
+                break;
+            case PAGE_RECORDS:
                 drawRecordsPage();
-            else if (g_page == PAGE_ADD)
+                break;
+            case PAGE_ADD:
                 drawAddPage();
-            else
+                break;
+            case PAGE_CHART:
+            default:
                 drawChartPage();
+                break;
+            }
             drawStatusBar();
             g_blockInput = 0;
             if (g_confirmOpen)
